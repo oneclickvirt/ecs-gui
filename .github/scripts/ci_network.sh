@@ -2,6 +2,10 @@
 # CI network operations have bounded retries; build and test commands are not retried.
 ci_retry() {
   local attempt status stdout_file stderr_file
+  local transient_errors='HTTP[^0-9]*(408|429|500|502|503|504)|timed? out|timeout|connection (reset|refused|closed)|temporary failure|TLS handshake|unexpected EOF|could not resolve host|failed to connect|remote end hung up'
+  if [[ "${1:-}" == ci_clone_attempt || "${2:-} ${3:-}" == 'git clone' ]]; then
+    transient_errors+='|empty reply from server'
+  fi
   stdout_file=$(mktemp)
   stderr_file=$(mktemp)
   for attempt in 1 2 3; do
@@ -13,7 +17,7 @@ ci_retry() {
     else
       status=$?
     fi
-    if [[ "$attempt" == 3 ]] || ! grep -Eiq 'HTTP[^0-9]*(408|429|500|502|503|504)|timed? out|timeout|connection (reset|refused|closed)|temporary failure|TLS handshake|unexpected EOF|could not resolve host|failed to connect|remote end hung up' "$stdout_file" "$stderr_file"; then
+    if [[ "$attempt" == 3 ]] || ! grep -Eiq "$transient_errors" "$stdout_file" "$stderr_file"; then
       cat "$stdout_file"
       cat "$stderr_file" >&2
       rm -f "$stdout_file" "$stderr_file"
