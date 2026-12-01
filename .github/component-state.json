@@ -1,19 +1,19 @@
 {
   "components": {
-    "github.com/oneclickvirt/UnlockTests": "v0.0.55",
+    "github.com/oneclickvirt/UnlockTests": "v0.0.56",
     "github.com/oneclickvirt/backtrace": "v0.0.21",
-    "github.com/oneclickvirt/basics": "v0.0.39",
+    "github.com/oneclickvirt/basics": "v0.0.40",
     "github.com/oneclickvirt/cputest": "v0.0.18",
     "github.com/oneclickvirt/dd": "v0.0.4",
     "github.com/oneclickvirt/defaultset": "v0.0.2-20261019011310",
     "github.com/oneclickvirt/disktest": "v0.0.25",
-    "github.com/oneclickvirt/ecs": "v0.2.31",
+    "github.com/oneclickvirt/ecs": "v0.2.32",
     "github.com/oneclickvirt/fio": "v0.0.4",
     "github.com/oneclickvirt/gostun": "v0.0.10",
     "github.com/oneclickvirt/mbw": "v0.0.3",
     "github.com/oneclickvirt/memorytest": "v0.0.14",
-    "github.com/oneclickvirt/nt3": "v0.0.27",
-    "github.com/oneclickvirt/pingtest": "v0.0.28",
+    "github.com/oneclickvirt/nt3": "v0.0.28",
+    "github.com/oneclickvirt/pingtest": "v0.0.29",
     "github.com/oneclickvirt/portchecker": "v0.0.7",
     "github.com/oneclickvirt/privatespeedtest": "v0.0.25",
     "github.com/oneclickvirt/security": "v0.0.22",
@@ -21,12 +21,12 @@
     "github.com/oneclickvirt/stream": "v0.0.3"
   },
   "fingerprints": {
-    "FyneApp.toml": "5cedf0cf02c00b40d57404addf9365cece36eaa069bc88c53a525a4b4613c0ca",
-    "VERSION": "4ce70733152daba047916c32d0f6671601a34c45272c34a50c886235652d9c25",
-    "go.mod": "684eda07ba06a3e0f3b9bc90f3fb4faaef12011e17e94dca4482e9e4ae882c26",
-    "go.sum": "4075ce4c0e4e00c19a2bbe4604a3f47e1ee58e0473fae2d3f52b8a7ca6b07342",
-    "internal/appmeta/version.go": "2554cadf9204337b439450818c343e7d6f2b447db2b6fe54da52c495fdc4cde5"
+    "FyneApp.toml": "639e8bebd4d87fec6642f380ab64a04d756b937940c69b341b2d4a7a58fa06d6",
+    "VERSION": "575319fa2b37e219385d7c031940542506ddc44da5421e9ea749b7b66e4d5822",
+    "go.mod": "3b73fa32fba9a9cd44ec45c798734924fbd527cd3af96bd4a4c3cd2a58f01a1d",
+    "go.sum": "b529ed8993e9c240f4dad0b9c5adc9a7601e80775bfa24348dd4a9faba61eb80",
+    "internal/appmeta/version.go": "14fa73b147f15114b6efa3ade125190940161248ac3abb44896497b0f41e1b57"
   },
   "format": 1,
-  "version": "v0.2.24"
+  "version": "v0.2.25"
 }
