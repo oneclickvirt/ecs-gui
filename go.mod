@@ -6,13 +6,13 @@ require (
 	fyne.io/fyne/v2 v2.7.4
 	github.com/imroc/req/v3 v3.61.0
 	github.com/mattn/go-runewidth v0.0.31
-	github.com/oneclickvirt/UnlockTests v0.0.52
+	github.com/oneclickvirt/UnlockTests v0.0.55
 	github.com/oneclickvirt/backtrace v0.0.21
 	github.com/oneclickvirt/basics v0.0.39
 	github.com/oneclickvirt/cputest v0.0.18
 	github.com/oneclickvirt/defaultset v0.0.2-20261019011310
 	github.com/oneclickvirt/disktest v0.0.25
-	github.com/oneclickvirt/ecs v0.2.29
+	github.com/oneclickvirt/ecs v0.2.31
 	github.com/oneclickvirt/gostun v0.0.10
 	github.com/oneclickvirt/memorytest v0.0.14
 	github.com/oneclickvirt/nt3 v0.0.27
