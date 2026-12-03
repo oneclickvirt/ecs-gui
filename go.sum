@@ -179,6 +179,8 @@ github.com/oneclickvirt/ecs v0.2.33 h1:/P592TPBY6cWSUmLRItsCB99SOTPETUrLNBA3hKrE
 github.com/oneclickvirt/ecs v0.2.33/go.mod h1:rKC/bxX72vY3EpGu+yL9RB3NPisGTUF2KBTDY8Bc+0U=
 github.com/oneclickvirt/ecs v0.2.34 h1:I89Y3xwoqTQEq6HOx8iEq97nR2EkpkuxKr5PSEx7fDo=
 github.com/oneclickvirt/ecs v0.2.34/go.mod h1:beg5HSVPsTgFF8mllU2FiMGFvGn4CUfLM++N2xLmiLo=
+github.com/oneclickvirt/ecs v0.2.35 h1:vfiJTHPBTl1rQ6w1xlZL9LdjoC2Tlo4I6eA9YwZ73j4=
+github.com/oneclickvirt/ecs v0.2.35/go.mod h1:2NiWxRTl//8rbts76Vr23QD9I74yewRz2c6+u3p7+T8=
 github.com/oneclickvirt/fio v0.0.4 h1:ayMF4YkAOCUyA7bN5Jb6L9424DIQ/24LVeGdbJqQBsw=
 github.com/oneclickvirt/fio v0.0.4/go.mod h1:NIq+XYTey68KNERGIy/oRDlzpwLzBVoHOCiqX8didsE=
 github.com/oneclickvirt/gostun v0.0.10 h1:bMjwng5v6UKEcFrg1BSYijS5DAU5aYiSt5+0LmKXKMI=
@@ -195,6 +197,8 @@ github.com/oneclickvirt/portchecker v0.0.7 h1:D3Q01FZgjGTrTBJgWqRoeFbBWViJl4gE+v
 github.com/oneclickvirt/portchecker v0.0.7/go.mod h1:9sjMDPCd4Z40wkYB0S9gQPGH8YPtnNE1ZJthVIuHUzA=
 github.com/oneclickvirt/privatespeedtest v0.0.25 h1:uMc8vmEv9UHxg6+IH0nF/CHP0n4+ffMRkDw63YH9N1E=
 github.com/oneclickvirt/privatespeedtest v0.0.25/go.mod h1:x9K1nY2Z5XfUtsmhYRSngTi9wHopkR9GHiVD26bjBKU=
+github.com/oneclickvirt/privatespeedtest v0.0.26 h1:WwPCq/8t1bE4g72qYftTTZs77CB729SELkDdpLBpgHs=
+github.com/oneclickvirt/privatespeedtest v0.0.26/go.mod h1:x9K1nY2Z5XfUtsmhYRSngTi9wHopkR9GHiVD26bjBKU=
 github.com/oneclickvirt/security v0.0.22 h1:AvDGfCnCYIjEPWkZAv9PsZCX9r56hJFNThTAchf9eoY=
 github.com/oneclickvirt/security v0.0.22/go.mod h1:Q5edXP6+LqYhSR8CLn03Y02IGsIsZ6kwmGh5Soa8ODE=
 github.com/oneclickvirt/security v0.0.23 h1:XOn4wUng5pSJItjkEXh4zjUEc/gn/6j26J3HB2WOos4=

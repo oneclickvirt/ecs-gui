@@ -7,7 +7,7 @@
     "github.com/oneclickvirt/dd": "v0.0.4",
     "github.com/oneclickvirt/defaultset": "v0.0.2-20261019011310",
     "github.com/oneclickvirt/disktest": "v0.0.25",
-    "github.com/oneclickvirt/ecs": "v0.2.34",
+    "github.com/oneclickvirt/ecs": "v0.2.35",
     "github.com/oneclickvirt/fio": "v0.0.4",
     "github.com/oneclickvirt/gostun": "v0.0.10",
     "github.com/oneclickvirt/mbw": "v0.0.3",
@@ -15,18 +15,18 @@
     "github.com/oneclickvirt/nt3": "v0.0.28",
     "github.com/oneclickvirt/pingtest": "v0.0.29",
     "github.com/oneclickvirt/portchecker": "v0.0.7",
-    "github.com/oneclickvirt/privatespeedtest": "v0.0.25",
+    "github.com/oneclickvirt/privatespeedtest": "v0.0.26",
     "github.com/oneclickvirt/security": "v0.0.23",
     "github.com/oneclickvirt/speedtest": "v0.0.37",
     "github.com/oneclickvirt/stream": "v0.0.3"
   },
   "fingerprints": {
-    "FyneApp.toml": "6998e9a2cdc5bd7c7321580ad56d53d1538b067c9bffbed82c67e2d28ec65e1c",
-    "VERSION": "49183d52c74b9a531afbf60bd254336851b09df2698d4156164845b522b8f708",
-    "go.mod": "ed4c545ee6edcd975fc051b006ca96ce20d519ed9870b1f0385f557967debcb3",
-    "go.sum": "1c60c27d46ad7e39a85d41cf93d0b6ba4fb80409a2931598ff3a7ff9142dc996",
-    "internal/appmeta/version.go": "f5837cdd1ec53492769214d917e7e476f03244f10b1e63056de1b45f8381d372"
+    "FyneApp.toml": "020795ec2b0c28cd25494b879605d212a1a06df4542ed30bfa1553c6bce8edb1",
+    "VERSION": "636418acc9d222c5da1706a876f2052fcc1f1f8599fb131cbeb514344a0dbe93",
+    "go.mod": "7017cafb4e8a31122aec6295a8606bbdc19e61c13d09b2b2499bb43c5d3a1db2",
+    "go.sum": "8138c261e7b2f31c76eb02c4437424c106d213b0dbc957f0343d76f5d8247a99",
+    "internal/appmeta/version.go": "2e50e36ab077069527b9a667469cc42d835c818daa1a02d6902308ede7374796"
   },
   "format": 1,
-  "version": "v0.2.27"
+  "version": "v0.2.28"
 }
