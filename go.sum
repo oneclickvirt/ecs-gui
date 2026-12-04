@@ -179,8 +179,8 @@ github.com/oneclickvirt/ecs v0.2.33 h1:/P592TPBY6cWSUmLRItsCB99SOTPETUrLNBA3hKrE
 github.com/oneclickvirt/ecs v0.2.33/go.mod h1:rKC/bxX72vY3EpGu+yL9RB3NPisGTUF2KBTDY8Bc+0U=
 github.com/oneclickvirt/ecs v0.2.34 h1:I89Y3xwoqTQEq6HOx8iEq97nR2EkpkuxKr5PSEx7fDo=
 github.com/oneclickvirt/ecs v0.2.34/go.mod h1:beg5HSVPsTgFF8mllU2FiMGFvGn4CUfLM++N2xLmiLo=
-github.com/oneclickvirt/ecs v0.2.35 h1:vfiJTHPBTl1rQ6w1xlZL9LdjoC2Tlo4I6eA9YwZ73j4=
-github.com/oneclickvirt/ecs v0.2.35/go.mod h1:2NiWxRTl//8rbts76Vr23QD9I74yewRz2c6+u3p7+T8=
+github.com/oneclickvirt/ecs v0.2.36 h1:TSNMuyDeSDF5uww7z+7LqijoRPHvBblIZ+C6mlLFw2w=
+github.com/oneclickvirt/ecs v0.2.36/go.mod h1:BtXtOMamEcAAb5vJlBfuwUPK8bgMVaZ5vZoKBjVY7Mg=
 github.com/oneclickvirt/fio v0.0.4 h1:ayMF4YkAOCUyA7bN5Jb6L9424DIQ/24LVeGdbJqQBsw=
 github.com/oneclickvirt/fio v0.0.4/go.mod h1:NIq+XYTey68KNERGIy/oRDlzpwLzBVoHOCiqX8didsE=
 github.com/oneclickvirt/gostun v0.0.10 h1:bMjwng5v6UKEcFrg1BSYijS5DAU5aYiSt5+0LmKXKMI=
@@ -203,8 +203,8 @@ github.com/oneclickvirt/security v0.0.22 h1:AvDGfCnCYIjEPWkZAv9PsZCX9r56hJFNThTA
 github.com/oneclickvirt/security v0.0.22/go.mod h1:Q5edXP6+LqYhSR8CLn03Y02IGsIsZ6kwmGh5Soa8ODE=
 github.com/oneclickvirt/security v0.0.23 h1:XOn4wUng5pSJItjkEXh4zjUEc/gn/6j26J3HB2WOos4=
 github.com/oneclickvirt/security v0.0.23/go.mod h1:Q5edXP6+LqYhSR8CLn03Y02IGsIsZ6kwmGh5Soa8ODE=
-github.com/oneclickvirt/speedtest v0.0.37 h1:8fRc448YJDVJc1vq1vk/S8jW40PGNItxbQ0dUr4uc8o=
-github.com/oneclickvirt/speedtest v0.0.37/go.mod h1:qlBE3C5LCqWxZip/JKVkjhdTcZuD4pFVkkWPXiCJhlY=
+github.com/oneclickvirt/speedtest v0.0.38 h1:fqzQ4Qz7ajmLssbxgrhKLiRY2Hr129agIIZs1VnvM9w=
+github.com/oneclickvirt/speedtest v0.0.38/go.mod h1:qlBE3C5LCqWxZip/JKVkjhdTcZuD4pFVkkWPXiCJhlY=
 github.com/oneclickvirt/stream v0.0.3 h1:sZXngjS5olfS9WQqgsPcMp7y9LQbKULK6JoH3vQ3ch8=
 github.com/oneclickvirt/stream v0.0.3/go.mod h1:oWaizaHTC2VQciBC9RfaLbAOf8qeR6n20/gY7QxriDE=
 github.com/oschwald/maxminddb-golang v1.13.1 h1:G3wwjdN9JmIK2o/ermkHM+98oX5fS+k5MbwsmL4MRQE=
