@@ -8,12 +8,12 @@ require (
 	github.com/mattn/go-runewidth v0.0.31
 	github.com/oneclickvirt/UnlockTests v0.0.57
 	github.com/oneclickvirt/backtrace v0.0.21
-	github.com/oneclickvirt/basics v0.0.40
+	github.com/oneclickvirt/basics v0.0.41
 	github.com/oneclickvirt/cputest v0.0.18
 	github.com/oneclickvirt/defaultset v0.0.2-20261019011310
 	github.com/oneclickvirt/disktest v0.0.25
-	github.com/oneclickvirt/ecs v0.2.36
-	github.com/oneclickvirt/gostun v0.0.10
+	github.com/oneclickvirt/ecs v0.2.37
+	github.com/oneclickvirt/gostun v0.0.11
 	github.com/oneclickvirt/memorytest v0.0.14
 	github.com/oneclickvirt/nt3 v0.0.28
 	github.com/oneclickvirt/pingtest v0.0.29
@@ -99,11 +99,11 @@ require (
 	github.com/oneclickvirt/stream v0.0.3 // indirect
 	github.com/oschwald/maxminddb-golang v1.13.1 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
-	github.com/pion/dtls/v2 v2.2.12 // indirect
+	github.com/pion/dtls/v3 v3.1.16 // indirect
 	github.com/pion/logging v0.2.4 // indirect
-	github.com/pion/stun/v2 v2.0.0 // indirect
-	github.com/pion/transport/v2 v2.2.10 // indirect
-	github.com/pion/transport/v3 v3.1.1 // indirect
+	github.com/pion/stun/v3 v3.1.7 // indirect
+	github.com/pion/transport/v4 v4.1.0 // indirect
+	github.com/pion/transport/v5 v5.0.0 // indirect
 	github.com/power-devops/perfstat v0.0.0-20260916203055-22a1a467d9f0 // indirect
 	github.com/prometheus-community/pro-bing v0.9.1 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
