@@ -7,7 +7,7 @@
     "github.com/oneclickvirt/dd": "v0.0.4",
     "github.com/oneclickvirt/defaultset": "v0.0.2-20261019011310",
     "github.com/oneclickvirt/disktest": "v0.0.25",
-    "github.com/oneclickvirt/ecs": "v0.2.38",
+    "github.com/oneclickvirt/ecs": "v0.2.39",
     "github.com/oneclickvirt/fio": "v0.0.4",
     "github.com/oneclickvirt/gostun": "v0.0.12",
     "github.com/oneclickvirt/mbw": "v0.0.3",
@@ -21,12 +21,12 @@
     "github.com/oneclickvirt/stream": "v0.0.3"
   },
   "fingerprints": {
-    "FyneApp.toml": "675a90bb7c356c172cbf2f9a13c9613b8e8b843401f74291cc5942a7f737a610",
-    "VERSION": "32184eeb4002cad5b1e85217985dcd1f1af0e3719af2958b1b712cfd8a0a2554",
-    "go.mod": "e176408af275955b448ae91169c119ad1ad48de82d75bcdd0934ac9825480cf8",
-    "go.sum": "e054ec8283b47b8d1d5ce763f7245d641c055fe8eeb6c5f0ec06dff43432e994",
-    "internal/appmeta/version.go": "c8c5eaa02f83abb1492cebd37f1e072067ac7f9995d9704a44e5c4028a1f2272"
+    "FyneApp.toml": "84feb4af84f587f0d270164d6c6ab3c796ac47fd3a33b1800e3f23edf3941afc",
+    "VERSION": "99652c7258cbcff31de3d74dd4e718c4c389d3f85fba120543be007d1bc473f8",
+    "go.mod": "86f2a274507b649117ac334442341bea468ef93c7f9d5fbdc7d28d20ebfd4bd8",
+    "go.sum": "933a404ecf54a9fb21ab4198f8cf6a6494866848bb5c59c08f9c60df16cf2984",
+    "internal/appmeta/version.go": "d928f37fb5aa5d272fd82921a84117c9a98d791d878620b92b6645b0e159f163"
   },
   "format": 1,
-  "version": "v0.2.33"
+  "version": "v0.2.34"
 }
