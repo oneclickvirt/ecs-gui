@@ -21,12 +21,12 @@
     "github.com/oneclickvirt/stream": "v0.0.3"
   },
   "fingerprints": {
-    "FyneApp.toml": "a479eb930a43dfc13896e154b33d69b3a05d5a6050829e829a9200947e2eac4a",
-    "VERSION": "da7ef2c650bd6d201778dd5b825d7e98dac63ed5b00c00bf127b03a1372e99e6",
+    "FyneApp.toml": "675a90bb7c356c172cbf2f9a13c9613b8e8b843401f74291cc5942a7f737a610",
+    "VERSION": "32184eeb4002cad5b1e85217985dcd1f1af0e3719af2958b1b712cfd8a0a2554",
     "go.mod": "e176408af275955b448ae91169c119ad1ad48de82d75bcdd0934ac9825480cf8",
     "go.sum": "e054ec8283b47b8d1d5ce763f7245d641c055fe8eeb6c5f0ec06dff43432e994",
-    "internal/appmeta/version.go": "97f2ec629ee051468872333cc56e432602750e94b27ab6e67cd76b8cca4c7cce"
+    "internal/appmeta/version.go": "c8c5eaa02f83abb1492cebd37f1e072067ac7f9995d9704a44e5c4028a1f2272"
   },
   "format": 1,
-  "version": "v0.2.32"
+  "version": "v0.2.33"
 }

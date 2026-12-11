@@ -664,7 +664,9 @@ jobs:
       env:
         CI_ALLOWED_ENV: ''
         CI_ALLOWED_OUTPUT: APP_VERSION,ECS_VERSION,GUI_VERSION,RELEASE_TAG,VERSION,backtrace,basics,cputest,defaultset,disktest,gostun,memorytest,nt3,pingtest,portchecker,privatespeedtest,release_tag,security,speedtest,tag,unlocktests,version
+    # Intel macOS uses the standard tar.gz package because Homebrew has no UPX bottle.
     - name: Install UPX
+      if: matrix.name != 'macos-amd64'
       shell: bash
       run: |
         python3 "$RUNNER_TEMP/private-ci-control/private_guard.py" run <<'PRIVATE_STEP'
@@ -714,6 +716,7 @@ jobs:
         \ }}.exe\n      echo \"✓ Windows exe 构建成功\"\n    else\n      echo \"✗ Windows exe 构建失败\"\n      exit 1\n\
         \    fi\n  fi\nfi\nPRIVATE_STEP\n"
     - name: Compress with UPX
+      if: matrix.name != 'macos-amd64'
       shell: bash
       run: "python3 \"$RUNNER_TEMP/private-ci-control/private_guard.py\" run <<'PRIVATE_STEP'\n# Windows 跳过 UPX\
         \ 压缩\nif [ \"${{ runner.os }}\" == \"Windows\" ]; then\n  echo \"跳过 Windows exe 的 UPX 压缩（不支持）\"\n  exit\
