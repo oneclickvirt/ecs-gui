@@ -521,11 +521,13 @@ jobs:
             libxxf86vm-dev:arm64 \
             libxi-dev:arm64 \
             libxcursor-dev:arm64 \
-            libxinerama-dev:arm64
+            libxinerama-dev:arm64 \
+            libwayland-dev:arm64 \
+            libxkbcommon-dev:arm64
         else
           # AMD64 使用默认源
           sudo apt-get update
-          sudo apt-get install -y libgl1-mesa-dev xorg-dev
+          sudo apt-get install -y libgl1-mesa-dev xorg-dev libwayland-dev libxkbcommon-dev
         fi
         PRIVATE_STEP
       shell: bash
