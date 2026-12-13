@@ -1,13 +1,13 @@
 {
   "components": {
-    "github.com/oneclickvirt/UnlockTests": "v0.0.59",
+    "github.com/oneclickvirt/UnlockTests": "v0.0.60",
     "github.com/oneclickvirt/backtrace": "v0.0.22",
     "github.com/oneclickvirt/basics": "v0.0.42",
     "github.com/oneclickvirt/cputest": "v0.0.21",
     "github.com/oneclickvirt/dd": "v0.0.4",
     "github.com/oneclickvirt/defaultset": "v0.0.2-20261019011310",
     "github.com/oneclickvirt/disktest": "v0.0.25",
-    "github.com/oneclickvirt/ecs": "v0.2.39",
+    "github.com/oneclickvirt/ecs": "v0.2.40",
     "github.com/oneclickvirt/fio": "v0.0.4",
     "github.com/oneclickvirt/gostun": "v0.0.12",
     "github.com/oneclickvirt/mbw": "v0.0.3",
@@ -16,17 +16,17 @@
     "github.com/oneclickvirt/pingtest": "v0.0.30",
     "github.com/oneclickvirt/portchecker": "v0.0.7",
     "github.com/oneclickvirt/privatespeedtest": "v0.0.27",
-    "github.com/oneclickvirt/security": "v0.0.24",
+    "github.com/oneclickvirt/security": "v0.0.25",
     "github.com/oneclickvirt/speedtest": "v0.0.39",
     "github.com/oneclickvirt/stream": "v0.0.3"
   },
   "fingerprints": {
-    "FyneApp.toml": "84feb4af84f587f0d270164d6c6ab3c796ac47fd3a33b1800e3f23edf3941afc",
-    "VERSION": "99652c7258cbcff31de3d74dd4e718c4c389d3f85fba120543be007d1bc473f8",
-    "go.mod": "86f2a274507b649117ac334442341bea468ef93c7f9d5fbdc7d28d20ebfd4bd8",
-    "go.sum": "933a404ecf54a9fb21ab4198f8cf6a6494866848bb5c59c08f9c60df16cf2984",
-    "internal/appmeta/version.go": "d928f37fb5aa5d272fd82921a84117c9a98d791d878620b92b6645b0e159f163"
+    "FyneApp.toml": "eafdfa53459961ec544d537363a1eb02c6ac9ac40022eb11f1c71dc5a50dc0ec",
+    "VERSION": "4729b6e0d7cf6b0e128f941a328d761e7412082977d2971b601c6535753e783a",
+    "go.mod": "f763aa2bf481211ecdebe3ea450d90bd155e2c72e0f818329051e76a4e2802ce",
+    "go.sum": "384d52fd7de7a97f0f3c236300b3a2cb3e4a67d7fb6f9c16719ff779c153c5f9",
+    "internal/appmeta/version.go": "c09fea0659db28fcb6408e63506058d8c700a976270d0b2ec098e296d9dcd593"
   },
   "format": 1,
-  "version": "v0.2.34"
+  "version": "v0.2.35"
 }
